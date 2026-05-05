@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DescubreYMejora - Bienestar, Productividad y Crecimiento Consciente</title>
+    
+    <!-- SEO Técnico Avanzado -->
+    <meta name="description" content="Aprende a mejorar un 1% cada día con nuestra guía de micro-hábitos, recetas saludables de 15 min y estrategias de salud mental. Tu espacio de bienestar consciente.">
+    <meta name="keywords" content="bienestar, micro-hábitos, salud mental, batch cooking, productividad consciente, crecimiento personal, minimalismo mental">
+    <meta name="author" content="DescubreYMejora">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <link rel="canonical" href="https://descubreymejora.com/" />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://descubreymejora.com/">
+    <meta property="og:title" content="DescubreYMejora - Bienestar y Crecimiento Consciente">
+    <meta property="og:description" content="Mejora tu vida un 1% cada día con consejos prácticos, recetas fáciles y micro-hábitos realistas.">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&q=80&w=1200">
+    <meta property="og:site_name" content="DescubreYMejora">
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="DescubreYMejora - Crecimiento Consciente">
+    <meta name="twitter:description" content="Inspiración diaria para una vida más organizada y equilibrada.">
+    <meta name="twitter:image" content="https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&q=80&w=1200">
+
+    <!-- Datos Estructurados JSON-LD Expandidos -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Blog",
+      "name": "DescubreYMejora",
+      "description": "Plataforma líder en bienestar, micro-hábitos y crecimiento personal consciente.",
+      "url": "https://descubreymejora.com/",
+      "inLanguage": "es-ES",
+      "publisher": {
+        "@type": "Organization",
+        "name": "DescubreYMejora",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://descubreymejora.com/logo.png"
+        },
+        "sameAs": [
+          "https://instagram.com/descubreymejora.oficial",
+          "https://www.threads.net/@descubreymejora.oficial"
+        ]
+      },
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://descubreymejora.com/?s={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    }
+    </script>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700;9..144,800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+          theme: {
+            extend: {
+              colors: {
+                primary: '#2d5a27',
+                secondary: '#94a684',
+                accent: '#dcae96',
+                background: '#fdfaf5',
+              },
+              fontFamily: {
+                serif: ['Fraunces', 'serif'],
+                sans: ['Plus Jakarta Sans', 'sans-serif'],
+              },
+              animation: {
+                'pop-success': 'pop-success 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards',
+                'fade-in-up': 'fade-in-up 0.8s ease-out forwards',
+              },
+              keyframes: {
+                'pop-success': {
+                  '0%': { transform: 'scale(0.5)', opacity: '0' },
+                  '70%': { transform: 'scale(1.2)', opacity: '1' },
+                  '100%': { transform: 'scale(1)', opacity: '1' },
+                },
+                'fade-in-up': {
+                  '0%': { opacity: '0', transform: 'translateY(20px)' },
+                  '100%': { opacity: '1', transform: 'translateY(0)' },
+                }
+              }
+            }
+          }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+        h1, h2, h3 {
+            font-family: 'Fraunces', serif;
+        }
+        .reveal-element {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 1s cubic-bezier(0.4, 0, 0.2, 1), 
+                        transform 1s cubic-bezier(0.4, 0, 0.2, 1);
+            will-change: opacity, transform;
+        }
+        .reveal-element.is-visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #fdfaf5; }
+        ::-webkit-scrollbar-thumb { background: #dcae96; border-radius: 10px; }
+        ::-webkit-scrollbar-thumb:hover { background: #2d5a27; }
+    </style>
+<script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@^19.2.3",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "@google/genai": "https://esm.sh/@google/genai@^1.38.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body class="bg-background text-gray-800">
+    <div id="root"></div>
+<script type="module" src="/index.tsx"></script>
+</body>
+</html>
